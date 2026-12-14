@@ -1,0 +1,54 @@
+:root {
+  --mq-purple: #6c4bd8;
+  --mq-purple-dark: #5236b0;
+  --mq-gold: #f6b93b;
+  --mq-sky: #eef3ff;
+  --mq-ink: #2b2d42;
+  --mq-white: #ffffff;
+  --mq-shadow: 0 10px 30px rgba(43, 45, 66, 0.08);
+  --mq-font-body: "Nunito", "Trebuchet MS", system-ui, sans-serif;
+  --mq-font-display: "Fredoka", "Trebuchet MS", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: var(--mq-font-body);
+  color: var(--mq-ink);
+  background: linear-gradient(180deg, var(--mq-sky) 0%, var(--mq-white) 280px);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+a { color: var(--mq-purple); }
+a:hover { color: var(--mq-purple-dark); }
+.wrap { width: min(960px, calc(100% - 32px)); margin: 0 auto; padding: 32px 0 48px; }
+.hero {
+  background: var(--mq-purple);
+  color: var(--mq-white);
+  border-radius: 24px;
+  padding: 48px 36px;
+  box-shadow: var(--mq-shadow);
+}
+.hero h1 { font-family: var(--mq-font-display); font-size: clamp(2rem, 5vw, 3.2rem); margin: 0 0 12px; line-height: 1.15; }
+.hero p { margin: 0 0 24px; max-width: 38rem; font-size: 1.1rem; }
+.actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn { display: inline-block; text-decoration: none; font-weight: 800; border-radius: 999px; padding: 12px 20px; }
+.btn-gold { background: var(--mq-gold); color: var(--mq-ink); }
+.btn-gold:hover { color: var(--mq-ink); filter: brightness(0.96); }
+.btn-ghost { background: transparent; color: var(--mq-white); border: 2px solid var(--mq-white); }
+.btn-ghost:hover { color: var(--mq-white); background: rgba(255, 255, 255, 0.12); }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 32px 0; }
+.card { background: var(--mq-white); border-radius: 18px; padding: 20px; box-shadow: var(--mq-shadow); }
+.card h2 { font-family: var(--mq-font-display); margin-top: 0; }
+.kicker { color: var(--mq-purple); font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; font-size: 0.8rem; margin-bottom: 8px; }
+.hero .kicker { color: var(--mq-gold); }
+.challenges { grid-column: 1 / -1; }
+.challenges ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 0; padding: 0; list-style: none; }
+.challenges li + li { border-left: 2px solid var(--mq-sky); padding-left: 16px; }
+
+@media (max-width: 720px) {
+  .hero { padding: 28px 20px; }
+  .grid, .challenges ul { grid-template-columns: 1fr; }
+  .challenges { grid-column: auto; }
+  .challenges li + li { border-left: none; padding-left: 0; padding-top: 12px; border-top: 2px solid var(--mq-sky); }
+}

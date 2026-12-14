@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Math Quest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero">
+        <p class="kicker">Team project</p>
+        <h1>Math Quest is a math game for kids.</h1>
+        <p>We built a small game where kids practice math by fighting monsters. You pick a hero, answer questions, and move across a map.</p>
+        <div class="actions">
+          <a class="btn btn-gold" href="https://math-app-oyy0.onrender.com" target="_blank" rel="noreferrer">Open Math Quest</a>
+          <a class="btn btn-ghost" href="https://github.com/crazymidget000/Math-App" target="_blank" rel="noreferrer">Github Repo</a>
+        </div>
+      </section>
+      <section class="grid">
+        <article class="card">
+          <p class="kicker">Gameplay</p>
+          <h2>Answer questions, beat the monster</h2>
+          <p>Right answers deal damage. If a kid gets stuck, a wizard can walk them through the problem. It helps with the steps, but it will not just tell them the answer.</p>
+        </article>
+        <article class="card">
+          <p class="kicker">Education Elements</p>
+          <h2>Five worlds, one skill at a time</h2>
+          <p>Kids start with addition, then subtraction, multiplication, and division. The last world mixes them. Finish one world and the next one opens.</p>
+        </article>
+        <article class="card">
+          <p class="kicker">Tech Stack</p>
+          <h2>Django + htmx</h2>
+          <p>Django, Postgres, and htmx, hosted on Render with a Neon database.</p>
+        </article>
+        <article class="card challenges">
+          <p class="kicker">Challenges</p>
+          <h2>Three harder features</h2>
+          <ul>
+            <li><strong>Live battles.</strong> HP and questions update with htmx, and the same form still works if JavaScript is off.</li>
+            <li><strong>CI and CD.</strong> Every pull request runs lint and tests. Merging to main deploys staging; production is a separate promote step.</li>
+            <li><strong>AI wizard.</strong> Hints come back as validated JSON, never leak the answer, are limited per player per day, and fall back to a canned hint if the model fails.</li>
+          </ul>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
